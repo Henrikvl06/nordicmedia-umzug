@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordic Media ist jetzt Stilcode – www.stilcodestudio.de</title>
+<meta name="description" content="Die Nordic Media GbR aus Niebüll heißt jetzt Stilcode GbR. Gleiches Team, gleiche Leistungen – ab sofort unter www.stilcodestudio.de.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.stilcodestudio.de/">
+<meta name="theme-color" content="#f7f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#071d19" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/stardom-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face {
+    font-family: "Stardom";
+    src: url("/fonts/stardom-400.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  /* Farben wie auf www.stilcodestudio.de (src/styles/theme.css) */
+  :root {
+    color-scheme: light dark;
+    --ink: #002A23;
+    --paper: #f7f4ef;
+    --surface: #ffffff;
+    --on-ink: #f7f4ef;
+    --klammer: #6F9A8E;
+    --gold-text: #8a6d48;
+    --gold-display: #9c7e5a;
+    --gold: #b8956a;
+    --muted: color-mix(in srgb, var(--ink) 68%, transparent);
+    --line: color-mix(in srgb, var(--ink) 12%, transparent);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ece7de;
+      --paper: #071d19;
+      --surface: #0c2823;
+      --on-ink: #071d19;
+      --klammer: #A3C4BA;
+      --gold-text: #c9a77a;
+      --gold-display: #b8956a;
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Stardom", Georgia, "Times New Roman", serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+  }
+
+  /* weicher Goldschimmer im Hintergrund, wie im Hero der Website */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: -20vmax;
+    z-index: -1;
+    background:
+      radial-gradient(40vmax 30vmax at 50% 38%, color-mix(in srgb, var(--gold) 16%, transparent), transparent 70%);
+    pointer-events: none;
+  }
+
+  main {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: 48px 20px;
+  }
+  .card {
+    width: 100%;
+    max-width: 640px;
+    text-align: center;
+  }
+
+  .logo { display: block; height: 44px; width: auto; margin: 0 auto 56px; }
+  .logo .stil { fill: var(--ink); }
+  .logo .klammer { fill: var(--klammer); }
+  .logo .code { fill: var(--gold); }
+
+  .label {
+    display: inline-block;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold-text);
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    margin: 0 0 24px;
+    font-weight: 400;
+    font-size: clamp(2.4rem, 7vw, 4.2rem);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  h1 em { font-style: italic; color: var(--gold-display); }
+
+  p.lead {
+    margin: 0 auto 40px;
+    max-width: 30em;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+  p.lead strong { color: var(--ink); font-weight: 600; }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 0 28px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--on-ink);
+    text-decoration: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 10px 30px color-mix(in srgb, var(--ink) 18%, transparent);
+    transition: transform 150ms ease, box-shadow 150ms ease;
+  }
+  .button:hover { transform: translateY(-1px); box-shadow: 0 14px 34px color-mix(in srgb, var(--ink) 24%, transparent); }
+  .button:active { transform: scale(0.97); }
+  .button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .button svg { width: 18px; height: 18px; transition: transform 150ms ease; }
+  .button:hover svg { transform: translateX(2px); }
+
+  .adresse {
+    display: block;
+    margin-top: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  footer {
+    padding: 24px 20px 32px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+  footer a { color: var(--gold-text); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  footer .sep { margin: 0 8px; opacity: 0.5; }
+  footer .nw { display: inline-block; white-space: nowrap; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .card > * { animation: auftauchen 700ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .card > *:nth-child(2) { animation-delay: 60ms; }
+    .card > *:nth-child(3) { animation-delay: 120ms; }
+    .card > *:nth-child(4) { animation-delay: 180ms; }
+    .card > *:nth-child(5) { animation-delay: 240ms; }
+    @keyframes auftauchen { from { opacity: 0; transform: translateY(14px); } }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <svg class="logo" viewBox="0 0 888 217" role="img" aria-label="Stilcode"><title>Stilcode</title><path class="stil" d="M52.00 178.00Q37.00 178.00 26.20 169.00L14.00 176.00L12.80 176.00L8.00 133.40L10.00 133.00Q21.60 176.00 50.80 176.00Q58.80 176.00 63.70 171.40Q68.60 166.80 68.60 159.80Q68.60 151.60 62.80 146.10Q57.00 140.60 48.60 137.30Q40.20 134.00 31.90 130.30Q23.60 126.60 17.80 119.30Q12.00 112.00 12.00 101.20Q12.00 88.60 20.80 80.10Q29.60 71.60 44.40 71.60Q55.60 71.60 64.80 79.60L77.60 73.60L78.80 73.60L81.40 108.60L79.40 109.00Q73.40 90.60 64.20 82.00Q55.00 73.40 44.60 73.40Q37.60 73.40 33.10 77.80Q28.60 82.20 28.60 88.80Q28.60 95.40 32.80 100.20Q37.00 105.00 43.30 107.80Q49.60 110.60 56.90 114.00Q64.20 117.40 70.50 121.00Q76.80 124.60 81.00 131.40Q85.20 138.20 85.20 147.40Q85.20 160.60 75.90 169.30Q66.60 178.00 52.00 178.00ZM165.40 157.80Q162.80 167.60 158.00 172.80Q153.20 178.00 143.40 178.00Q128.40 178.00 119.50 169.10Q110.60 160.20 110.60 141.00L110.60 75.60L95.80 75.60L95.80 73.60L110.60 73.60L110.60 61.60L133.80 36.00L135.00 36.00L135.00 73.60L163.20 73.60L163.20 75.60L135.00 75.60L135.00 153.00Q135.00 174.80 148.20 174.80Q159.20 174.80 163.60 157.20ZM214.00 42.00Q214.00 48.60 209.90 52.60Q205.80 56.60 199.80 56.60Q193.80 56.60 189.60 52.60Q185.40 48.60 185.40 42.00Q185.40 36.00 189.60 32.00Q193.80 28.00 199.80 28.00Q205.80 28.00 209.90 32.00Q214.00 36.00 214.00 42.00ZM229.00 176.00L172.20 176.00L172.20 174.80L188.40 173.80L188.40 76.40L172.20 75.60L172.20 74.40L212.80 73.60L212.80 173.80L229.00 174.80ZM293.80 176.00L237.00 176.00L237.00 174.80L253.20 173.80L253.20 32.80L237.00 32.00L237.00 30.80L277.60 30.00L277.60 173.80L293.80 174.80Z"/><path class="klammer" d="M368.80 209.00L365.40 209.00Q351.80 209.00 342.60 205.10Q333.40 201.20 328.60 193.90Q323.80 186.60 321.90 178.30Q320.00 170.00 320.00 159.00Q320.00 147.00 324.60 117.80L310.20 109.00L310.20 108.20L324.60 99.40Q320.00 69.80 320.00 58.00Q320.00 47.00 321.90 38.70Q323.80 30.40 328.60 23.10Q333.40 15.80 342.60 11.90Q351.80 8.00 365.40 8.00L368.80 8.00L368.80 9.80L365.80 9.80Q346.00 9.80 337.30 17.90Q328.60 26.00 328.60 38.40Q328.60 47.40 335.40 61.90Q342.20 76.40 342.20 82.80Q342.20 84.60 341.80 86.20Q341.40 87.80 341.10 88.90Q340.80 90.00 339.50 91.40Q338.20 92.80 337.70 93.40Q337.20 94.00 335.20 95.30Q333.20 96.60 332.60 97.00Q332.00 97.40 329.30 98.90Q326.60 100.40 326.00 100.80L312.60 108.60L326.00 116.40Q326.80 116.80 329.70 118.50Q332.60 120.20 333.30 120.70Q334.00 121.20 336.10 122.60Q338.20 124.00 338.80 124.90Q339.40 125.80 340.50 127.40Q341.60 129.00 341.90 130.70Q342.20 132.40 342.20 134.40Q342.20 140.60 335.40 155.20Q328.60 169.80 328.60 178.60Q328.60 191.00 337.30 199.10Q346.00 207.20 365.80 207.20L368.80 207.20Z"/><path class="code" d="M428.40 178.00Q408.20 178.00 393.50 163.40Q378.80 148.80 378.80 124.80Q378.80 101.20 393.50 86.40Q408.20 71.60 428.00 71.60Q440.20 71.60 449.80 80.60L463.40 73.60L464.60 73.60L465.80 111.20L463.80 111.60L460.60 102.80Q449.80 73.40 427.80 73.40Q419.60 73.40 415.10 77.40Q410.60 81.40 408.20 92.60Q405.80 103.80 405.80 124.80Q405.80 145.60 408.80 156.80Q411.80 168.00 417.00 171.70Q422.20 175.40 431.40 175.40Q453.60 175.40 463.40 151.20L465.20 152.00Q459.80 164.80 451.20 171.40Q442.60 178.00 428.40 178.00ZM580.80 124.80Q580.80 148.80 566.00 163.40Q551.20 178.00 530.40 178.00Q509.40 178.00 494.60 163.40Q479.80 148.80 479.80 124.80Q479.80 101.00 494.60 86.30Q509.40 71.60 530.40 71.60Q551.20 71.60 566.00 86.30Q580.80 101.00 580.80 124.80ZM551.40 157.20Q553.80 146.00 553.80 124.80Q553.80 103.60 551.50 92.50Q549.20 81.40 544.40 77.40Q539.60 73.40 530.40 73.40Q521.20 73.40 516.30 77.40Q511.40 81.40 509.10 92.50Q506.80 103.60 506.80 124.80Q506.80 146.00 509.10 157.10Q511.40 168.20 516.30 172.20Q521.20 176.20 530.40 176.20Q539.60 176.20 544.40 172.20Q549.20 168.20 551.40 157.20ZM641.20 178.00Q623.80 178.00 609.30 163.80Q594.80 149.60 594.80 125.80Q594.80 100.80 609.40 86.20Q624.00 71.60 642.00 71.60Q658.40 71.60 666.80 85.60L666.80 32.80L650.60 32.00L650.60 30.80L691.20 30.00L691.20 173.80L707.40 174.80L707.40 176.00L673.80 176.00L667.40 163.00Q658.80 178.00 641.20 178.00ZM644.00 175.80Q651.20 175.80 657.40 171.40Q663.60 167.00 666.80 159.20L666.80 90.40Q663.60 82.60 657.40 78.20Q651.20 73.80 644.00 73.80Q635.20 73.80 630.60 78.10Q626.00 82.40 623.90 93.50Q621.80 104.60 621.80 125.80Q621.80 155.00 626.50 165.40Q631.20 175.80 644.00 175.80ZM811.00 151.80Q800.60 178.00 769.80 178.00Q747.40 178.00 732.90 163.20Q718.40 148.40 718.40 124.80Q718.40 101.60 732.50 86.60Q746.60 71.60 766.00 71.60Q784.80 71.60 797.90 86.00Q811.00 100.40 812.80 123.60L745.40 123.60Q745.60 153.80 751.70 164.60Q757.80 175.40 773.80 175.40Q799.40 175.40 809.20 151.00ZM766.00 73.40Q754.20 73.40 749.80 83.90Q745.40 94.40 745.40 121.60L786.20 121.60Q786.20 102.20 783.90 91.60Q781.60 81.00 777.50 77.20Q773.40 73.40 766.00 73.40Z"/><path class="klammer" d="M821.20 209.00L821.20 207.20L824.20 207.20Q844.00 207.20 852.70 199.10Q861.40 191.00 861.40 178.60Q861.40 169.80 854.60 155.20Q847.80 140.60 847.80 134.40Q847.80 132.60 848.20 131.00Q848.60 129.40 848.90 128.30Q849.20 127.20 850.50 125.80Q851.80 124.40 852.30 123.80Q852.80 123.20 854.80 121.90Q856.80 120.60 857.40 120.20Q858.00 119.80 860.70 118.30Q863.40 116.80 864.00 116.40L877.40 108.60L864.00 100.80Q863.40 100.40 860.70 98.90Q858.00 97.40 857.40 97.00Q856.80 96.60 854.80 95.30Q852.80 94.00 852.30 93.40Q851.80 92.80 850.50 91.40Q849.20 90.00 848.90 88.90Q848.60 87.80 848.20 86.20Q847.80 84.60 847.80 82.80Q847.80 76.40 854.60 61.90Q861.40 47.40 861.40 38.40Q861.40 26.00 852.70 17.90Q844.00 9.80 824.20 9.80L821.20 9.80L821.20 8.00L824.60 8.00Q838.20 8.00 847.40 11.90Q856.60 15.80 861.40 23.10Q866.20 30.40 868.10 38.70Q870.00 47.00 870.00 58.00Q870.00 69.80 865.40 99.40L879.80 108.20L879.80 109.00L865.40 117.80Q870.00 147.00 870.00 159.00Q870.00 170.00 868.10 178.30Q866.20 186.60 861.40 193.90Q856.60 201.20 847.40 205.10Q838.20 209.00 824.60 209.00Z"/></svg>
+    <span class="label">Neuer Name · Neue Adresse</span>
+    <h1>Aus Nordic Media<br>wird <em>Stilcode.</em></h1>
+    <p class="lead">Die Nordic Media GbR heißt jetzt <strong>Stilcode GbR</strong>. Gleiches Team, gleiche Leistungen – Sie finden uns ab sofort unter einer neuen Adresse.</p>
+    <div>
+      <a class="button" id="weiter" href="https://www.stilcodestudio.de/">
+        Zur neuen Website
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <span class="adresse">www.stilcodestudio.de</span>
+    </div>
+  </div>
+</main>
+<footer>
+  <span class="nw">Stilcode GbR (vormals Nordic Media GbR)</span><span class="sep">·</span><span class="nw">Hooger Straße 12, 25899 Niebüll</span><span class="sep">·</span><a class="nw" href="mailto:kontakt@stilcodestudio.de">kontakt@stilcodestudio.de</a><br>
+  <a href="https://www.stilcodestudio.de/impressum">Impressum</a><span class="sep">·</span><a href="https://www.stilcodestudio.de/datenschutz">Datenschutz</a>
+</footer>
+<script>
+  // Alte Unterseiten (z. B. /produkte) führen direkt zur gleichen Seite auf der neuen Domain.
+  (function () {
+    var seiten = ["/produkte", "/produkte/web-pakete", "/produkte/web-pakete-plus", "/produkte/branding", "/produkte/web-branding-plus", "/produkte/katalog", "/produkte/berater",
+      "/berater", "/referenzen", "/ueber-uns", "/kontakt", "/feedback", "/datenschutz", "/impressum", "/auth", "/warenkorb", "/konto", "/software"];
+    var pfad = location.pathname.replace(/\/+$/, "");
+    if (seiten.indexOf(pfad) !== -1) {
+      document.getElementById("weiter").href = "https://www.stilcodestudio.de" + pfad;
+    }
+  })();
+</script>
+</body>
+</html>
